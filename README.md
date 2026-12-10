@@ -353,13 +353,13 @@ The dashboard (`dashboard/index.html`) replays two days of seed 0 under two poli
 
 CI (`.github/workflows/ci.yml`) runs ruff, the tests, a check that the tables in this README match `results/`, and a small run of every experiment and of the validation on the committed six-hour sample of the trace (`data/trace/sample_jobs.csv`), and of the calibration on a committed sample of 200 repeated keys (`data/trace/sample_recurring.csv`).
 
-## Data, licences and sources
+## Data, licenses and sources
 
-- **Trace.** Alibaba PAI GPU cluster trace, [`cluster-trace-gpu-v2020`](https://github.com/alibaba/clusterdata/tree/master/cluster-trace-gpu-v2020), published by Alibaba under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://github.com/alibaba/clusterdata/blob/master/cluster-trace-gpu-v2020/LICENSE). The full tables are not in this repository; `scripts/download_trace.py` fetches them. Three small derived files are committed with attribution: the GPUs and CPU cores per type (`data/trace/fleet.csv`), every job submitted in six hours of trace day 40 (`data/trace/sample_jobs.csv`, 4,046 jobs, job and user names removed) and every successful run of 200 repeated keys (`data/trace/sample_recurring.csv`, group names replaced by numbers). The changes made to the original data are listed in `data/trace/README.md`. As the trace's authors ask, please cite their paper:
+- **Trace.** Alibaba PAI GPU cluster trace, [`cluster-trace-gpu-v2020`](https://github.com/alibaba/clusterdata/tree/master/cluster-trace-gpu-v2020), published by Alibaba under the [Creative Commons Attribution 4.0 International license (CC BY 4.0)](https://github.com/alibaba/clusterdata/blob/master/cluster-trace-gpu-v2020/LICENSE). The full tables are not in this repository; `scripts/download_trace.py` fetches them. Three small derived files are committed with attribution: the GPUs and CPU cores per type (`data/trace/fleet.csv`), every job submitted in six hours of trace day 40 (`data/trace/sample_jobs.csv`, 4,046 jobs, job and user names removed) and every successful run of 200 repeated keys (`data/trace/sample_recurring.csv`, group names replaced by numbers). The changes made to the original data are listed in `data/trace/README.md`. As the trace's authors ask, please cite their paper:
 
   > Q. Weng, W. Xiao, Y. Yu, W. Wang, C. Wang, J. He, Y. Li, L. Zhang, W. Lin, Y. Ding. *MLaaS in the Wild: Workload Analysis and Scheduling in Large-Scale Heterogeneous GPU Clusters.* USENIX NSDI 2022.
 
-- **Speeds.** D. Narayanan, K. Santhanam, F. Kazhamiaka, A. Phanishayee, M. Zaharia. *Heterogeneity-Aware Cluster Scheduling Policies for Deep Learning Workloads.* OSDI 2020. Throughput file from [github.com/stanford-futuredata/gavel](https://github.com/stanford-futuredata/gavel) (MIT licence, reproduced in `data/speeds/README.md`).
+- **Speeds.** D. Narayanan, K. Santhanam, F. Kazhamiaka, A. Phanishayee, M. Zaharia. *Heterogeneity-Aware Cluster Scheduling Policies for Deep Learning Workloads.* OSDI 2020. Throughput file from [github.com/stanford-futuredata/gavel](https://github.com/stanford-futuredata/gavel) (MIT license, reproduced in `data/speeds/README.md`).
 - **T4.** R. Xu, F. Han, Q. Ta. *Deep Learning Performance on T4 GPUs with MLPerf Benchmarks.* Dell EMC, March 2019.
 
-Code: MIT licence.
+Code: Apache-2.0 license. See [LICENSE](LICENSE).

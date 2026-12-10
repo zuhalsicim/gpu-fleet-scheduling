@@ -3,7 +3,7 @@ name = "gpu-fleet-scheduling"
 version = "1.1.1"
 description = "How much faster do jobs finish on a mixed GPU fleet when the scheduler knows which GPU type suits which job?"
 requires-python = ">=3.12"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
